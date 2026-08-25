@@ -41,9 +41,9 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/<your-github-username>/dsh-task-sounds.git"
+    "url": "git+https://github.com/henrytang2011win-coder/dsh-task-sounds.git"
   },
-  "homepage": "https://github.com/<your-github-username>/dsh-task-sounds#readme",
+  "homepage": "https://github.com/henrytang2011win-coder/dsh-task-sounds#readme",
   "_comment": [
     "================ dsh-task-sounds 包清单说明 ================",
     "type: module —— 本包是 ESM",

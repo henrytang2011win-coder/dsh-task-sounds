@@ -2,7 +2,7 @@
 #
 # 提交方式：向 awesome-dsh-plugin/awesome-dsh-plugin 仓库提 PR，
 # 新增一个文件 data/plugins/<owner>__dsh-task-sounds.yml（内容即本文件，
-# 把 <your-github-username> 换成你的 GitHub 用户名），然后按仓库
+# 把 henrytang2011win-coder 换成你的 GitHub 用户名），然后按仓库
 # contributing.md 重新生成 README 一起提交。
 #
 # 注意：
@@ -14,8 +14,8 @@
 #   - CI 自动检查：仓库创建满 1 天、提交数 ≥ 10、package.json 声明
 #     dsh.bundle manifest（本包已声明）、仓库带 dsh-plugin topic
 ---
-url: https://github.com/<your-github-username>/dsh-task-sounds
-name: <your-github-username>/dsh-task-sounds
+url: https://github.com/henrytang2011win-coder/dsh-task-sounds
+name: henrytang2011win-coder/dsh-task-sounds
 category: notify
 description:
   en: 'Task-complete and question notification sounds for the DeepSeek Harness Web UI: a soft chime when the agent finishes a turn, a ding-dong when it asks you something (questions, plan reviews, approvals). Synthesized Web Audio, zero assets, mute toggle and volume slider in the session header and settings.'

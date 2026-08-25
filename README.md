@@ -58,10 +58,11 @@ registry. To list this plugin there:
    registry-verifies the npm package against the repo, so publish **before**
    the PR.
 3. **Open a PR** against `awesome-dsh-plugin/awesome-dsh-plugin` adding one
-   file `data/plugins/<owner>__dsh-task-sounds.yml` — the exact content is in
-   [`awesome-dsh-plugin-entry.yml`](./awesome-dsh-plugin-entry.yml) (replace
-   `<your-github-username>`). Then, inside your clone of that repo, regenerate
-   both READMEs and commit them together:
+   file `data/plugins/henrytang2011win-coder__dsh-task-sounds.yml` — the exact
+   content is in
+   [`awesome-dsh-plugin-entry.yml`](./awesome-dsh-plugin-entry.yml), already
+   filled in. Then, inside your clone of that repo, regenerate both READMEs
+   and commit them together:
 
    ```sh
    npm ci

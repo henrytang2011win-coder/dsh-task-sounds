@@ -48,10 +48,9 @@ DSH 插件市场（[dshmarket](https://github.com/dsh-market/dsh-market)）的�
    会作为发布前自检自动运行）。市场构建时会对仓库做 npm 映射校验，所以
    **先发布 npm，再提 PR**。
 3. **向 `awesome-dsh-plugin/awesome-dsh-plugin` 提 PR**，新增一个文件
-   `data/plugins/<你的用户名>__dsh-task-sounds.yml`（精确内容见
-   [`awesome-dsh-plugin-entry.yml`](./awesome-dsh-plugin-entry.yml)，替换
-   `<your-github-username>`）；然后在那个仓库的克隆里重新生成两个 README
-   一起提交：
+   `data/plugins/henrytang2011win-coder__dsh-task-sounds.yml`（精确内容见
+   [`awesome-dsh-plugin-entry.yml`](./awesome-dsh-plugin-entry.yml)，已填好你的
+   用户名）；然后在那个仓库的克隆里重新生成两个 README 一起提交：
 
    ```sh
    npm ci
