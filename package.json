@@ -1,0 +1,71 @@
+{
+  "name": "dsh-task-sounds",
+  "version": "0.1.0",
+  "description": "Task-complete & question notification sounds for the DeepSeek Harness Web UI. · 任务完成与提问提示音：Agent 完成任务或向你提问时播放提示音。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": "./client/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "client",
+    "cordis.patch.yml",
+    "scripts",
+    "LICENSE",
+    "README.md",
+    "README.zh.md"
+  ],
+  "scripts": {
+    "test": "node test/smoke.mjs",
+    "prepack": "node scripts/prepack-check.js"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek",
+    "harness",
+    "notification",
+    "sound",
+    "chime",
+    "alert",
+    "task-complete",
+    "提示音"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/<your-github-username>/dsh-task-sounds.git"
+  },
+  "homepage": "https://github.com/<your-github-username>/dsh-task-sounds#readme",
+  "_comment": [
+    "================ dsh-task-sounds 包清单说明 ================",
+    "type: module —— 本包是 ESM",
+    "main: lib/index.js —— 宿主半侧入口（Cordis 插件：apply 空实现，本插件纯客户端）",
+    "exports['./client'] —— 浏览器半侧入口，DSH 模块系统按它提供 /plugins/dsh-task-sounds/client.js",
+    "dsh.bundle.patch —— 声明本包是 bundle，patch 文件是 cordis.patch.yml（安装后自动进层栈）",
+    "dsh.client.platform —— 声明浏览器半侧平台（web）",
+    "files —— npm publish 只发这些目录/文件",
+    "peerDependencies —— 运行时由宿主（DSH）提供的模块，本包不打包它们"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/"
+  }
+}
